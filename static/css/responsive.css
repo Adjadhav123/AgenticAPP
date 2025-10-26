@@ -1,0 +1,222 @@
+/* Responsive CSS for Sudhamrit Dairy Farm */
+
+/* Mobile First Approach */
+@media (max-width: 576px) {
+  .navbar-brand {
+    font-size: 1.2rem !important;
+    margin-left: 8px !important;
+  }
+  
+  .navbar-nav .nav-link {
+    padding: 0.5rem 0.75rem !important;
+    font-size: 0.9rem;
+  }
+  
+  .cover-container {
+    padding: 1rem !important;
+  }
+  
+  .cover-inner {
+    padding: 1rem !important;
+  }
+  
+  h1 {
+    font-size: 1.8rem !important;
+  }
+  
+  .lead {
+    font-size: 1rem !important;
+  }
+  
+  .stat-card {
+    padding: 1rem !important;
+    margin-bottom: 1rem;
+  }
+  
+  .stat-icon {
+    font-size: 2rem !important;
+  }
+  
+  .action-buttons .btn {
+    display: block;
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+  
+  .dropdown-menu {
+    min-width: 200px !important;
+  }
+  
+  .navbar-toggler {
+    border: none;
+    padding: 0.25rem 0.5rem;
+  }
+  
+  .flash-messages {
+    right: 10px !important;
+    left: 10px !important;
+    max-width: none !important;
+  }
+}
+
+/* Tablet Styles */
+@media (min-width: 577px) and (max-width: 768px) {
+  .navbar-brand {
+    font-size: 1.5rem;
+    margin-left: 20px;
+  }
+  
+  .cover-inner {
+    padding: 1.5rem;
+  }
+  
+  h1 {
+    font-size: 2.2rem;
+  }
+  
+  .stat-card {
+    padding: 1.25rem;
+  }
+  
+  .action-buttons .btn {
+    margin: 0.25rem;
+  }
+}
+
+/* Desktop Styles */
+@media (min-width: 769px) {
+  .navbar-brand {
+    margin-left: 40px;
+  }
+  
+  .nav-item.dropdown:hover .dropdown-menu {
+    display: block !important;
+  }
+  
+  .dropdown-menu {
+    margin-top: 0.75rem;
+  }
+}
+
+/* Large Desktop Styles */
+@media (min-width: 1200px) {
+  .container-fluid {
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+  
+  .cover-inner {
+    max-width: 1000px;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .navbar,
+  .flash-messages,
+  .action-buttons {
+    display: none !important;
+  }
+  
+  body {
+    background: white !important;
+    color: black !important;
+  }
+  
+  .cover-container {
+    min-height: auto !important;
+  }
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+  .navbar {
+    background: #000 !important;
+    border-bottom: 2px solid #fff;
+  }
+  
+  .navbar-brand,
+  .nav-link {
+    color: #fff !important;
+  }
+  
+  .dropdown-menu {
+    background: #000;
+    border: 2px solid #fff;
+  }
+  
+  .dropdown-item {
+    color: #fff !important;
+  }
+  
+  .dropdown-item:hover {
+    background: #fff !important;
+    color: #000 !important;
+  }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --primary-color: #34d399;
+    --primary-dark: #059669;
+    --secondary-color: #064e3b;
+    --accent-color: #f3f4f6;
+    --text-color: #f9fafb;
+    --text-light: #d1d5db;
+    --card-bg: rgba(0, 0, 0, 0.8);
+  }
+  
+  .navbar {
+    background: rgba(0, 0, 0, 0.95) !important;
+  }
+  
+  .dropdown-menu {
+    background: #1f2937;
+    border-color: #374151;
+  }
+  
+  .dropdown-item {
+    color: #f9fafb;
+  }
+  
+  .dropdown-item:hover {
+    background: #374151;
+    color: #34d399;
+  }
+}
+
+/* Focus Styles for Accessibility */
+.nav-link:focus,
+.dropdown-toggle:focus,
+.btn:focus {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-color);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-dark);
+}
